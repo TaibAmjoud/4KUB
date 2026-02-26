@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fleetman-postion-tracker
+spec:
+  selector:
+    matchLabels:
+      app: fleetman-postion-tracker
+  template:
+    metadata:
+      labels:
+        app: fleetman-postion-tracker
+    spec:
+      containers:
+        - name: fleetman-postion-tracker
+          image: supinfo4kube/position-tracker:1.0.1
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: "production-microservice"
