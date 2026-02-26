@@ -34,10 +34,10 @@ kubectl apply -f .
 
 ```bash
 
-kubectl get pods .
+kubectl get pods
 ```
 ## Vérifier les services :
 
 ```bash
-kubectl get services .
+kubectl get services
 ```
